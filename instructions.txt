@@ -1,0 +1,4 @@
+MAKE SURE NODE JS AND ALL PYTHON DEPENDENCIES ARE INSTALLED
+
+1. run app.py in the model-api folder
+2. open a new terminal and type npm run dev
